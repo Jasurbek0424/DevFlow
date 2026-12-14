@@ -1,0 +1,8 @@
+{
+  "name": "devflow",
+  "private": true,
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "pnpm --filter @devflow/web dev"
+  }
+}
