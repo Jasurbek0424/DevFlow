@@ -236,9 +236,11 @@ A feature is not considered complete simply because it works in one manual scena
 
 ## 5. Development Roadmap
 
-The roadmap is divided into product milestones and learning milestones.
+EPIC order, numbering, and status are maintained in one place: the [README roadmap](../../README.md#development-roadmap).
 
-### EPIC 0 — Project Foundation
+This section describes the tasks and learning focus of each EPIC, by name.
+
+### Project Foundation
 
 **Objective:** Establish a clean and maintainable development environment.
 
@@ -263,7 +265,7 @@ Learning focus:
 - FSD principles.
 - Tooling and development workflows.
 
-### EPIC 1 — Application Foundation
+### Frontend Architecture
 
 **Objective:** Build the main frontend application structure.
 
@@ -284,7 +286,7 @@ Learning focus:
 - UI architecture.
 - Reusable component design.
 
-### EPIC 2 — API Workspace
+### API Workspace
 
 **Objective:** Implement the API client experience.
 
@@ -309,7 +311,7 @@ Learning focus:
 - State management.
 - Data modeling.
 
-### EPIC 3 — Tunnel Dashboard
+### Tunnel Dashboard
 
 **Objective:** Build the tunnel management interface.
 
@@ -329,7 +331,7 @@ Learning focus:
 - Error handling.
 - UI state synchronization.
 
-### EPIC 4 — Traffic Inspector
+### Traffic Inspector
 
 **Objective:** Build a real-time HTTP traffic inspection interface.
 
@@ -353,7 +355,7 @@ Learning focus:
 - High-volume data rendering.
 - Performance optimization.
 
-### EPIC 5 — Monitoring
+### Monitoring Dashboard
 
 **Objective:** Visualize tunnel and API performance.
 
@@ -372,7 +374,7 @@ Learning focus:
 - Efficient rendering.
 - Data transformation.
 
-### EPIC 6 — Local Persistence
+### Local Persistence
 
 **Objective:** Make important development data available locally.
 
@@ -392,7 +394,7 @@ Learning focus:
 - Cache invalidation.
 - Data consistency.
 
-### EPIC 7 — Go Backend
+### Backend Foundation
 
 **Objective:** Implement the backend services.
 
@@ -418,7 +420,7 @@ Learning focus:
 - Database access.
 - Concurrency.
 
-### EPIC 8 — Tunnel Engine
+### Tunnel Engine
 
 **Objective:** Implement the core reverse tunneling infrastructure.
 
@@ -444,7 +446,7 @@ Learning focus:
 - Distributed systems.
 - Concurrent processing.
 
-### EPIC 9 — Team Collaboration
+### Team Collaboration
 
 **Objective:** Support collaborative development workflows.
 
@@ -463,7 +465,7 @@ Learning focus:
 - Data isolation.
 - Collaboration workflows.
 
-### EPIC 10 — Production Readiness
+### Production Readiness
 
 **Objective:** Prepare DevFlow for real-world usage.
 

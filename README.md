@@ -265,19 +265,33 @@ Frontend and Go modules will be managed independently where appropriate. Turbore
 
 ## Development Roadmap
 
-Development will be divided into incremental milestones.
+Development is divided into incremental milestones, implemented in order.
 
-| Phase | Scope | Status |
-|---|---|---|
-| EPIC 0 | Project Foundation | Planned |
-| EPIC 1 | Core Backend | Planned |
-| EPIC 2 | Tunnel Engine | Planned |
-| EPIC 3 | Tunnel Dashboard | Planned |
-| EPIC 4 | Traffic Inspector | Planned |
-| EPIC 5 | API Workspace | Planned |
-| EPIC 6 | Monitoring | Planned |
-| EPIC 7 | Local Persistence | Planned |
-| EPIC 8 | Team Collaboration | Planned |
+| EPIC | Name | Scope | Status |
+|---|---|---|---|
+| 0 | Project Foundation | Git, Vite, React, TypeScript, tooling | In progress |
+| 1 | Frontend Architecture | FSD, routing, layouts, shared UI | Planned |
+| 2 | API Workspace | Request builder, collections, environments | Planned |
+| 3 | Tunnel Dashboard | Tunnel management UI | Planned |
+| 4 | Traffic Inspector | Real-time traffic UI, filtering, virtualization | Planned |
+| 5 | Monitoring Dashboard | Metrics, charts, analytics UI | Planned |
+| 6 | Local Persistence | IndexedDB, Dexie, local data | Planned |
+| 7 | Backend Foundation | Go, PostgreSQL, Redis, REST API | Planned |
+| 8 | Tunnel Engine | Go CLI, gateway, reverse tunneling | Planned |
+| 9 | Frontend–Backend Integration | API, WebSocket, authentication, synchronization | Planned |
+| 10 | Team Collaboration | Members, roles, shared resources | Planned |
+| 11 | Production Readiness | Testing, security, profiling, deployment | Planned |
+
+### Development Strategy
+
+**Stage 1 — Frontend (current)**
+React + TypeScript + Vite. UI, architecture, state management, and the API client, traffic inspector, and monitoring interfaces. *(EPIC 0–6)*
+
+**Stage 2 — Backend**
+Go + PostgreSQL + Redis. REST API, authentication, workspaces, tunnel gateway, and CLI agent. *(EPIC 7–8)*
+
+**Stage 3 — Integration**
+Connecting frontend and backend: WebSocket, real-time events, testing, and optimization. *(EPIC 9–11)*
 
 ### Initial Development Priority
 
