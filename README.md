@@ -175,34 +175,35 @@ The Data Plane is separated from the Control Plane to avoid routing high-volume 
 
 ### Frontend
 
-| Technology | Purpose |
-|---|---|
-| React | UI development |
-| TypeScript | Type safety |
-| Vite | Development and build tooling |
-| TanStack Query | Server state management |
-| Zustand | Client/UI state |
-| React Hook Form | Form management |
-| Zod | Schema validation |
-| TanStack Table | Data tables |
-| TanStack Virtual | List virtualization |
-| Apache ECharts | Metrics visualization |
-| Dexie | IndexedDB persistence |
-| Monaco Editor | Request and response editor |
-| Vitest | Unit testing |
-| React Testing Library | Component testing |
-| Playwright | E2E testing |
+| Technology            | Purpose                       |
+| --------------------- | ----------------------------- |
+| React                 | UI development                |
+| TypeScript            | Type safety                   |
+| Vite                  | Development and build tooling |
+| TanStack Query        | Server state management       |
+| Zustand               | Client/UI state               |
+| React Hook Form       | Form management               |
+| Zod                   | Schema validation             |
+| TanStack Table        | Data tables                   |
+| TanStack Virtual      | List virtualization           |
+| Apache ECharts        | Metrics visualization         |
+| Dexie                 | IndexedDB persistence         |
+| Monaco Editor         | Request and response editor   |
+| Vitest                | Unit testing                  |
+| React Testing Library | Component testing             |
+| Playwright            | E2E testing                   |
+| Tailwind              | Style                         |
 
 ### Backend
 
-| Technology | Purpose |
-|---|---|
-| Go | Backend services |
-| PostgreSQL | Primary database |
-| Redis | Cache and connection state |
-| WebSocket | Real-time communication |
-| HTTP | REST API |
-| Docker | Local infrastructure |
+| Technology | Purpose                    |
+| ---------- | -------------------------- |
+| Go         | Backend services           |
+| PostgreSQL | Primary database           |
+| Redis      | Cache and connection state |
+| WebSocket  | Real-time communication    |
+| HTTP       | REST API                   |
+| Docker     | Local infrastructure       |
 
 ### Architecture & Tooling
 
@@ -267,31 +268,31 @@ Frontend and Go modules will be managed independently where appropriate. Turbore
 
 Development is divided into incremental milestones, implemented in order.
 
-| EPIC | Name | Scope | Status |
-|---|---|---|---|
-| 0 | Project Foundation | Git, Vite, React, TypeScript, tooling | In progress |
-| 1 | Frontend Architecture | FSD, routing, layouts, shared UI | Planned |
-| 2 | API Workspace | Request builder, collections, environments | Planned |
-| 3 | Tunnel Dashboard | Tunnel management UI | Planned |
-| 4 | Traffic Inspector | Real-time traffic UI, filtering, virtualization | Planned |
-| 5 | Monitoring Dashboard | Metrics, charts, analytics UI | Planned |
-| 6 | Local Persistence | IndexedDB, Dexie, local data | Planned |
-| 7 | Backend Foundation | Go, PostgreSQL, Redis, REST API | Planned |
-| 8 | Tunnel Engine | Go CLI, gateway, reverse tunneling | Planned |
-| 9 | Frontend–Backend Integration | API, WebSocket, authentication, synchronization | Planned |
-| 10 | Team Collaboration | Members, roles, shared resources | Planned |
-| 11 | Production Readiness | Testing, security, profiling, deployment | Planned |
+| EPIC | Name                         | Scope                                           | Status      |
+| ---- | ---------------------------- | ----------------------------------------------- | ----------- |
+| 0    | Project Foundation           | Git, Vite, React, TypeScript, tooling           | In progress |
+| 1    | Frontend Architecture        | FSD, routing, layouts, shared UI                | Planned     |
+| 2    | API Workspace                | Request builder, collections, environments      | Planned     |
+| 3    | Tunnel Dashboard             | Tunnel management UI                            | Planned     |
+| 4    | Traffic Inspector            | Real-time traffic UI, filtering, virtualization | Planned     |
+| 5    | Monitoring Dashboard         | Metrics, charts, analytics UI                   | Planned     |
+| 6    | Local Persistence            | IndexedDB, Dexie, local data                    | Planned     |
+| 7    | Backend Foundation           | Go, PostgreSQL, Redis, REST API                 | Planned     |
+| 8    | Tunnel Engine                | Go CLI, gateway, reverse tunneling              | Planned     |
+| 9    | Frontend–Backend Integration | API, WebSocket, authentication, synchronization | Planned     |
+| 10   | Team Collaboration           | Members, roles, shared resources                | Planned     |
+| 11   | Production Readiness         | Testing, security, profiling, deployment        | Planned     |
 
 ### Development Strategy
 
 **Stage 1 — Frontend (current)**
-React + TypeScript + Vite. UI, architecture, state management, and the API client, traffic inspector, and monitoring interfaces. *(EPIC 0–6)*
+React + TypeScript + Vite. UI, architecture, state management, and the API client, traffic inspector, and monitoring interfaces. _(EPIC 0–6)_
 
 **Stage 2 — Backend**
-Go + PostgreSQL + Redis. REST API, authentication, workspaces, tunnel gateway, and CLI agent. *(EPIC 7–8)*
+Go + PostgreSQL + Redis. REST API, authentication, workspaces, tunnel gateway, and CLI agent. _(EPIC 7–8)_
 
 **Stage 3 — Integration**
-Connecting frontend and backend: WebSocket, real-time events, testing, and optimization. *(EPIC 9–11)*
+Connecting frontend and backend: WebSocket, real-time events, testing, and optimization. _(EPIC 9–11)_
 
 ### Initial Development Priority
 
