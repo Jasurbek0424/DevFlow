@@ -30,6 +30,7 @@ Build a unified developer infrastructure platform that provides:
 The development process will focus on strengthening the following skills:
 
 **Frontend Engineering**
+
 - Advanced React and TypeScript.
 - Feature-Sliced Design (FSD).
 - Component architecture and reusable abstractions.
@@ -41,6 +42,7 @@ The development process will focus on strengthening the following skills:
 - Unit, integration, and E2E testing.
 
 **Frontend System Design**
+
 - Application architecture.
 - Modular and scalable frontend design.
 - Data flow and state synchronization.
@@ -52,6 +54,7 @@ The development process will focus on strengthening the following skills:
 - Performance and scalability trade-offs.
 
 **Backend Engineering**
+
 - Learn Go through practical implementation.
 - Understand HTTP servers and REST API design.
 - Work with PostgreSQL and Redis.
@@ -63,6 +66,7 @@ The development process will focus on strengthening the following skills:
 - Write tests and maintainable backend services.
 
 **Software Engineering Practices**
+
 - Git workflows and meaningful commits.
 - Clean code and separation of concerns.
 - SOLID principles where appropriate.
@@ -159,6 +163,7 @@ Every feature will follow the same engineering workflow.
 Understand what needs to be built.
 
 Questions:
+
 - What problem does this feature solve?
 - Who uses it?
 - What are the expected behaviors?
@@ -170,6 +175,7 @@ Questions:
 Design the solution before implementation.
 
 We will consider:
+
 - Component structure.
 - Data flow.
 - State ownership.
@@ -185,6 +191,7 @@ The developer writes the implementation manually.
 The assistant should not immediately provide complete solutions.
 
 Instead, the preferred approach is:
+
 1. Explain the task.
 2. Provide technical direction.
 3. Give hints when needed.
@@ -198,6 +205,7 @@ Complete code examples should be provided when necessary for understanding a dif
 Review the implementation as a Senior Engineer would.
 
 Review criteria:
+
 - Correctness.
 - Readability.
 - Type safety.
@@ -213,6 +221,7 @@ Review criteria:
 Identify opportunities to improve the implementation.
 
 Examples:
+
 - Remove unnecessary re-renders.
 - Improve algorithmic complexity.
 - Reduce unnecessary network requests.
@@ -225,6 +234,7 @@ Examples:
 Write tests for important functionality.
 
 Depending on the feature:
+
 - Unit tests.
 - Component tests.
 - Integration tests.
@@ -245,6 +255,7 @@ This section describes the tasks and learning focus of each EPIC, by name.
 **Objective:** Establish a clean and maintainable development environment.
 
 Tasks:
+
 - Create GitHub repository.
 - Clone repository locally.
 - Initialize React + TypeScript + Vite.
@@ -259,6 +270,7 @@ Tasks:
 - Establish Git commit conventions.
 
 Learning focus:
+
 - Git and repository management.
 - Vite internals and configuration.
 - TypeScript configuration.
@@ -270,6 +282,7 @@ Learning focus:
 **Objective:** Build the main frontend application structure.
 
 Tasks:
+
 - Application layout.
 - Sidebar and navigation.
 - Routing.
@@ -280,6 +293,7 @@ Tasks:
 - Responsive layout.
 
 Learning focus:
+
 - React composition.
 - Component boundaries.
 - Routing.
@@ -291,6 +305,7 @@ Learning focus:
 **Objective:** Implement the API client experience.
 
 Tasks:
+
 - Request builder.
 - HTTP method selection.
 - URL input.
@@ -303,6 +318,7 @@ Tasks:
 - Request history.
 
 Learning focus:
+
 - Fetch API.
 - HTTP protocol fundamentals.
 - Request lifecycle.
@@ -316,6 +332,7 @@ Learning focus:
 **Objective:** Build the tunnel management interface.
 
 Tasks:
+
 - Tunnel list.
 - Tunnel creation interface.
 - Tunnel configuration.
@@ -325,6 +342,7 @@ Tasks:
 - Tunnel details.
 
 Learning focus:
+
 - Server state.
 - API mutations.
 - Optimistic updates.
@@ -336,6 +354,7 @@ Learning focus:
 **Objective:** Build a real-time HTTP traffic inspection interface.
 
 Tasks:
+
 - Traffic list.
 - Request details.
 - Response details.
@@ -347,6 +366,7 @@ Tasks:
 - Virtualized traffic list.
 
 Learning focus:
+
 - WebSocket.
 - Event-driven architecture.
 - Real-time UI updates.
@@ -360,6 +380,7 @@ Learning focus:
 **Objective:** Visualize tunnel and API performance.
 
 Tasks:
+
 - Request volume charts.
 - Response time charts.
 - Status code distribution.
@@ -368,6 +389,7 @@ Tasks:
 - Monitoring overview.
 
 Learning focus:
+
 - Data visualization.
 - Aggregation.
 - Time-series data.
@@ -379,6 +401,7 @@ Learning focus:
 **Objective:** Make important development data available locally.
 
 Tasks:
+
 - IndexedDB integration.
 - Dexie configuration.
 - Local collections.
@@ -388,6 +411,7 @@ Tasks:
 - Local preferences.
 
 Learning focus:
+
 - Browser storage.
 - IndexedDB.
 - Persistence strategies.
@@ -399,6 +423,7 @@ Learning focus:
 **Objective:** Implement the backend services.
 
 Tasks:
+
 - Go project foundation.
 - HTTP server.
 - REST API.
@@ -411,6 +436,7 @@ Tasks:
 - WebSocket server.
 
 Learning focus:
+
 - Go syntax and idioms.
 - Structs and interfaces.
 - Error handling.
@@ -425,6 +451,7 @@ Learning focus:
 **Objective:** Implement the core reverse tunneling infrastructure.
 
 Tasks:
+
 - CLI agent.
 - Tunnel registration.
 - Persistent connection.
@@ -439,6 +466,7 @@ Tasks:
 - Streaming and backpressure.
 
 Learning focus:
+
 - Networking.
 - Reverse proxy architecture.
 - TCP and HTTP fundamentals.
@@ -451,6 +479,7 @@ Learning focus:
 **Objective:** Support collaborative development workflows.
 
 Tasks:
+
 - Workspace members.
 - Invitations.
 - Role-based permissions.
@@ -459,6 +488,7 @@ Tasks:
 - Workspace settings.
 
 Learning focus:
+
 - Authorization.
 - Access control.
 - Multi-tenant architecture.
@@ -470,6 +500,7 @@ Learning focus:
 **Objective:** Prepare DevFlow for real-world usage.
 
 Tasks:
+
 - Automated CI/CD.
 - Load testing.
 - Security review.
@@ -480,6 +511,7 @@ Tasks:
 - Reliability improvements.
 
 Learning focus:
+
 - Production engineering.
 - Observability.
 - Scalability.
@@ -490,24 +522,24 @@ Learning focus:
 
 ## 6. Technology Decisions
 
-| Area | Selected technology |
-|---|---|
-| Frontend | React + TypeScript |
-| Build tool | Vite |
-| Frontend architecture | FSD |
-| Package manager | pnpm |
-| Monorepo tooling | Turborepo |
-| Server state | TanStack Query |
-| Client state | Zustand |
-| Forms | React Hook Form |
-| Validation | Zod |
-| Local database | IndexedDB + Dexie |
-| Backend | Go |
-| Primary database | PostgreSQL |
-| Cache | Redis |
-| Real-time communication | WebSocket |
-| Testing | Vitest, RTL, Playwright |
-| Infrastructure | Docker Compose |
+| Area                    | Selected technology     |
+| ----------------------- | ----------------------- |
+| Frontend                | React + TypeScript      |
+| Build tool              | Vite                    |
+| Frontend architecture   | FSD                     |
+| Package manager         | pnpm                    |
+| Monorepo tooling        | Turborepo               |
+| Server state            | TanStack Query          |
+| Client state            | Zustand                 |
+| Forms                   | React Hook Form         |
+| Validation              | Zod                     |
+| Local database          | IndexedDB + Dexie       |
+| Backend                 | Go                      |
+| Primary database        | PostgreSQL              |
+| Cache                   | Redis                   |
+| Real-time communication | WebSocket               |
+| Testing                 | Vitest, RTL, Playwright |
+| Infrastructure          | Docker Compose          |
 
 These are the initial technology decisions. Changes should be based on clear technical reasons rather than trends.
 
@@ -579,6 +611,7 @@ The objective is to develop the judgment and practical skills expected of a Seni
 The development process should remain educational and collaborative.
 
 **The developer:**
+
 - Writes the majority of the implementation.
 - Explains architectural decisions.
 - Attempts solutions independently.
@@ -586,6 +619,7 @@ The development process should remain educational and collaborative.
 - Reviews and improves their own code.
 
 **The assistant:**
+
 - Defines tasks and acceptance criteria.
 - Explains unfamiliar concepts.
 - Helps evaluate architectural decisions.
