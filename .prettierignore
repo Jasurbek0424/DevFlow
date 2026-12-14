@@ -1,0 +1,16 @@
+build/
+.turbo/
+.cache/
+
+pnpm-lock.yaml
+
+*.min.js
+*.min.css
+
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
