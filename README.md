@@ -321,6 +321,39 @@ DevFlow is being developed with the following principles:
 - **Testability:** Keep core logic independently testable.
 - **Maintainability:** Prefer clear abstractions over unnecessary complexity.
 
+## Commit Conventions
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/):
+
+```text
+type(scope): subject
+```
+
+| Type       | Use for                                                  |
+| ---------- | -------------------------------------------------------- |
+| `feat`     | New functionality                                        |
+| `fix`      | Bug fix                                                  |
+| `refactor` | Code change that keeps behavior the same                 |
+| `perf`     | Performance improvement                                  |
+| `test`     | Adding or changing tests only                            |
+| `docs`     | Documentation only                                       |
+| `style`    | Formatting only, no change in code meaning               |
+| `build`    | Build system, package manager, or dependencies           |
+| `ci`       | CI/CD pipelines                                          |
+| `chore`    | Repository maintenance that fits none of the types above |
+
+**Scope** is the app or package the change belongs to, such as `web`. Omit it for repository-wide changes.
+
+**Subject** is written in the imperative mood ("add", not "added"), starts with a lowercase letter, and has no trailing period. Keep the whole first line within 72 characters.
+
+Each commit contains one logical change. If the reason is not obvious from the diff, explain it in the commit body.
+
+```text
+feat(web): add application shell
+test(web): set up vitest and testing library
+build: switch to pnpm workspaces
+```
+
 ## Development Philosophy
 
 DevFlow is also a practical engineering project.
