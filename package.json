@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "pnpm --filter @devflow/web dev",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test": "pnpm --filter @devflow/web test"
   },
   "devDependencies": {
     "prettier": "^3.10.2"
